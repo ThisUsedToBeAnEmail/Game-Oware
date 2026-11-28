@@ -35,6 +35,7 @@ t/22-pick.t
 t/23-options.t
 t/24-round-trip.t
 t/25-history.t
+t/26-save.t
 t/manifest.t
 t/pod-coverage.t
 t/lib/Game/Oware/Test/Play.pm
@@ -44,5 +45,3 @@ xt/awari-oracle.t
 xt/bot-ladder.t
 xt/cycle-measure.t
 xt/perft.t
-META.yml                                 Module YAML meta-data (added by MakeMaker)
-META.json                                Module JSON meta-data (added by MakeMaker)
